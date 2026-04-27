@@ -17,7 +17,7 @@ O projeto conta com testes unitários utilizando JUnit para validação das regr
 ##  Tecnologias
 
 * Java
-* NetBeans
+* IntelliJ
 * JUnit
 ##  Autor
 Projeto desenvolvido para fins acadêmicos.
